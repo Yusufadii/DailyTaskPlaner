@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Daily Task Planner</string>
+    <string name="title_detail_task">Detail Kegiatan</string>
+    <string name="hint_task_title">Judul kegiatan (wajib)</string>
+    <string name="hint_task_notes">Catatan tambahan</string>
+    <string name="hint_task_url">Tautan referensi (opsional, https://...)</string>
+    <string name="label_category">Kategori:</string>
+    <string name="label_priority">Prioritas:</string>
+    <string name="priority_low">Rendah</string>
+    <string name="priority_medium">Sedang</string>
+    <string name="priority_high">Tinggi</string>
+    <string name="checkbox_reminder">Aktifkan pengingat kegiatan</string>
+    <string name="btn_pick_date">Pilih Tanggal</string>
+    <string name="btn_pick_time">Pilih Jam</string>
+    <string name="btn_save_task">Simpan Kegiatan</string>
+    <string name="btn_open_link">Buka Tautan</string>
+    <string name="btn_share_task">Bagikan</string>
+    <string name="menu_clear_all">Hapus Semua</string>
+    <string name="menu_about">Tentang Aplikasi</string>
+    <string name="dialog_delete_title">Konfirmasi Hapus</string>
+    <string name="dialog_delete_all_msg">Hapus seluruh kegiatan yang tersimpan?</string>
+    <string name="dialog_delete_item_msg">Hapus kegiatan "%1$s"?</string>
+    <string name="toast_title_required">Judul kegiatan tidak boleh kosong</string>
+    <string name="toast_task_saved">Kegiatan berhasil disimpan</string>
+    <string name="toast_no_app">Tidak ada aplikasi yang mendukung aksi ini</string>
+    <string name="toast_url_required">Masukkan tautan terlebih dahulu</string>
+    <string name="toast_reminder_time_passed">Waktu kegiatan sudah lewat, pengingat tidak dijadwalkan</string>
+    <string name="toast_notification_permission_needed">Izin notifikasi belum diberikan, pengingat tidak akan muncul</string>
+    <string name="label_status">Status:</string>
+    <string name="channel_name">Pengingat Kegiatan</string>
+    <string name="channel_desc">Notifikasi pengingat kegiatan sesuai tanggal dan jam</string>
+
+    <string-array name="task_statuses">
+        <item>Belum Dimulai</item>
+        <item>Sedang Dikerjakan</item>
+        <item>Selesai</item>
+    </string-array>
+
+    <string-array name="task_categories">
+        <item>Kuliah</item>
+        <item>Kerja</item>
+        <item>Pribadi</item>
+        <item>Kesehatan</item>
+    </string-array>
+</resources>
